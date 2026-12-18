@@ -26,4 +26,6 @@ Analicé las ventas de AdventureWorks del año 2017 combinando datos de pedidos,
 - **¿Por qué el ROI de Estados Unidos es tan alto frente a otros países?** Porque su beneficio bruto es mayor y el costo de campaña es parecido en todos los países.
 - **Si el gasto de campañas subiera 50%, ¿qué pasaría con el ROI?** El ROI% bajaría, quedando más lejos del punto de pagar su propia campaña.
 
-> Nota: las consultas SQL de las partes 1 a 4 están en las lecciones de práctica de la plataforma y no se incluyen en esta carpeta todavía.
+
+## Consultas SQL
+Mis consultas están en [`consultas.sql`](consultas.sql).
